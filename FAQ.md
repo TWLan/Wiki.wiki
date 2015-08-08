@@ -45,8 +45,8 @@ When it's ready. It's as simple as that.
 You can monitor the [Milestones in the issue tracker](https://github.com/TWLan/Issues/milestones) to get an idea how ready it is.
 
 ###### Q: How can I translate the TWLan to my language?
-Go [here](https://twlan-lang.siguza.net/) and login.
-If you do not have an account yet, contact us via facebook or the forum.
+Go [here](https://twlan-lang.siguza.net/) and login.<br>
+If you do not have an account yet, contact us via facebook or the forum.<br>
 There you will see the missing translations for your language, and will
-be able to suggest new translations and vote for specific translations.
+be able to suggest new translations and vote for specific translations.<br>
 If your language is missing and on general questions, feel free to contact us
