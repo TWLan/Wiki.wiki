@@ -17,3 +17,4 @@ It is read-only to the public, but if you feel that some important information i
 - [Download Page](https://twlan.github.io/)
 - [Issue Tracker](https://github.com/TWLan/Issues)
 - [Translation Center](https://twlan-lang.siguza.net/#/login)
+- [Milestone/Release progress](https://github.com/TWLan/Issues/milestones)
