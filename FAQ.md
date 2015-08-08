@@ -32,7 +32,10 @@ Again, as per the [TWLan License](https://github.com/TWLan/twlan.github.io/wiki/
 ###### Q: How can I change the settings?
 
 Currently, you'll have to edit the files in `htdocs/config`.  
-Non-alpha version will include an interface for this in the admin panel.
+Non-alpha version will include an interface for this in the admin panel.<br>
+If you want to change the **language**, edit the `htdocs/config/app.json` file
+and search for ``"lang": "de"`` entry and replace ``de`` with your language (e.g. ``en``)
+and save the file.
 
 ###### Q: How can I create a new world?
 
