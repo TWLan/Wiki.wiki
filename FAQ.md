@@ -47,6 +47,6 @@ You can monitor the [Milestones in the issue tracker](https://github.com/TWLan/I
 ###### Q: How can I translate the TWLan to my language?
 Go [here](https://twlan-lang.siguza.net/) and login.<br>
 If you do not have an account yet, contact us via facebook or the forum.<br>
-There you will see the missing translations for your language, and will
+After logging in you will see the missing translations for your language, and will
 be able to suggest new translations and vote for specific translations.<br>
 If your language is missing and on general questions, feel free to contact us
