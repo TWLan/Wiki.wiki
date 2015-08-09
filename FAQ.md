@@ -41,6 +41,8 @@ If the setting you want to change does **not** affect the event system (such as 
 If the setting **does** affect the event system, however (such as world speed, or resource production), you'll have to restart the game, in order for the event system to respond to the changes.  
 If you're unsure, just restart, it shouldn't take long anyway.
 
+Once we have a config editor, restarting manually will no longer be necessary.
+
 ###### Q: How can I change the language?
 
 1. Open `htdocs/config/app.json` in a text editor.
