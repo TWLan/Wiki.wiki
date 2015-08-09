@@ -7,9 +7,11 @@ It is read-only to the public, but if you feel that some important information i
 
 #### Table of Contents:
 
-- **FAQ** ([English](https://github.com/TWLan/Wiki/wiki/FAQ) / Deutsch (to be written))
-- **Install instructions** ([English](https://github.com/TWLan/Wiki/wiki/Install-instructions) / Deutsch (to be written))
-- **License** ([English](https://github.com/TWLan/Wiki/wiki/License) / Deutsch (to be written))
+| English | Deutsch |
+| :-: | :-: |
+| [FAQ](https://github.com/TWLan/Wiki/wiki/FAQ) | [FAQ](https://github.com/TWLan/Wiki/wiki/FAQ.de) |
+| [Installation guide](https://github.com/TWLan/Wiki/wiki/Installation-guide) | [Installationsanweisungen](https://github.com/TWLan/Wiki/wiki/Installation-guide.de) |
+| [License](https://github.com/TWLan/Wiki/wiki/License) | [Lizenz](https://github.com/TWLan/Wiki/wiki/License.de) |
 
 #### Other stuff:
 
