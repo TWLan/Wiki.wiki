@@ -1,3 +1,7 @@
+Languages: **[ English ] [ [Deutsch](https://github.com/TWLan/Wiki/wiki/FAQ.de) ]**
+
+---
+
 ###### Q: What is TWLan?
 
 TWLan stands for "Tribal Wars Local Area Network".  
