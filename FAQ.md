@@ -17,7 +17,7 @@ Yes.
 
 ###### Q: How can I play?
 
-See the [install instructions](https://github.com/TWLan/twlan.github.io/wiki/Install-instructions).
+See the [installation guide](https://github.com/TWLan/Wiki/wiki/Installation-guide).
 
 ###### Q: Where can I post bug reports or feature requests?
 
