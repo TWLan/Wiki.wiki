@@ -33,9 +33,28 @@ Again, as per the [TWLan License](https://github.com/TWLan/twlan.github.io/wiki/
 
 Currently, you'll have to edit the files in `htdocs/config`.  
 Non-alpha version will include an interface for this in the admin panel.<br>
-If you want to change the **language**, edit the `htdocs/config/app.json` file
-and search for ``"lang": "de"`` entry and replace ``de`` with your language (e.g. ``en``)
-and save the file.
+
+###### Q: Can I change the settings while the game is running?
+
+This might be a bad idea, currently.  
+If the setting you want to change does **not** affect the event system (such as the language, or the name/description of a world), nothing should break.  
+If the setting **does** affect the event system, however (such as world speed, or resource production), you'll have to restart the game, in order for the event system to respond to the changes.  
+If you're unsure, just restart, it shouldn't take long anyway.
+
+###### Q: How can I change the language?
+
+1. Open `htdocs/config/app.json` in a text editor.
+2. Search for the line `"lang": "de"`.
+3. Replace `de` with your language code, e.g. `en`.
+4. Save the file.
+
+###### Q: How can I change the world speed?
+
+1. Open `htdocs/config/worlds/world/world.json` in a text editor.
+2. Search for the line `"speed": 5000,`.
+3. Replace `5000` with the speed you want.
+4. Save the file.
+5. **Restart the TWLan**.
 
 ###### Q: How can I create a new world?
 
@@ -47,9 +66,9 @@ There is currently no easy version to do that (which is one of the reasons the c
 When it's ready. It's as simple as that.  
 You can monitor the [Milestones in the issue tracker](https://github.com/TWLan/Issues/milestones) to get an idea how ready it is.
 
-###### Q: How can I translate the TWLan to my language?
-Go [here](https://twlan-lang.siguza.net/) and login.<br>
-If you do not have an account yet, contact us via facebook or the forum.<br>
-After logging in you will see the missing translations for your language, and will
-be able to suggest new translations and vote for specific translations.<br>
-If your language is missing and on general questions, feel free to contact us
+###### Q: Can I help translate the TWLan to another language?
+
+Yes, you can do that in out [Translation Center](https://twlan-lang.siguza.net/).  
+If you do not yet have an account, contact us via [Facebook](https://www.facebook.com/TribalWarsLan) or send one of the Developers (those with a blue name) a private message in our [Forum](http://twlan.org/showteam.php).  
+After logging in, you will be able to see which parts of each language file still needs translation, as well as add your own translations, and vote for certain translations, in case there is more than one for the same thing.  
+If we do not yet have your language listed there at all, just contact us again via one of the methods mentioned above.
