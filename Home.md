@@ -11,7 +11,7 @@ It is read-only to the public, but if you feel that some important information i
 | :-: | :-: |
 | [FAQ](https://github.com/TWLan/Wiki/wiki/FAQ) | [FAQ](https://github.com/TWLan/Wiki/wiki/FAQ.de) |
 | [Installation guide](https://github.com/TWLan/Wiki/wiki/Installation-guide) | [Installationsanweisungen](https://github.com/TWLan/Wiki/wiki/Installation-guide.de) |
-| [License](https://github.com/TWLan/Wiki/wiki/License) | [Lizenz](https://github.com/TWLan/Wiki/wiki/License.de) |
+| [License](https://github.com/TWLan/Wiki/wiki/License) | *to be written* |
 
 #### Other stuff:
 
