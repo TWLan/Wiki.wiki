@@ -1,3 +1,7 @@
+**Language: [ English ] [ [Deutsch](https://github.com/TWLan/Wiki/wiki/Installation-guide.de) ]**
+
+---
+
 1. Download the latest version for your system from the [TWLan Project Page](https://twlan.github.io/).
 2. Extract the archive.
 3. Only for Windows, if you Windows version is **older** than Windows 10:  
