@@ -54,7 +54,7 @@ Once we have a config editor, restarting manually will no longer be necessary.
 
 1. Open `htdocs/config/worlds/world/world.json` in a text editor.
 2. Search for the line `"speed": 5000,`.
-3. Replace `5000` with the speed you want.
+3. Replace `5000` with the desired speed.
 4. Save the file.
 5. **Restart the TWLan**.
 
