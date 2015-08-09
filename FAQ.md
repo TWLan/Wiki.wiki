@@ -32,7 +32,7 @@ Again, as per the [TWLan License](https://github.com/TWLan/twlan.github.io/wiki/
 ###### Q: How can I change the settings?
 
 Currently, you'll have to edit the files in `htdocs/config`.  
-Non-alpha version will include an interface for this in the admin panel.
+Non-alpha versions will include an interface for this in the admin panel.
 
 ###### Q: Can I change the settings while the game is running?
 
