@@ -17,7 +17,7 @@ See the [install instructions](https://github.com/TWLan/twlan.github.io/wiki/Ins
 
 ###### Q: Where can I post bug reports or feature requests?
 
-If you make sure to accompany bug reports with **detailed steps to reproduce** the bug, and feature requests with an explanation of why that should be a core feature, then you can post them [here](https://github.com/TWLan/Issues/issues).
+If you make sure to accompany bug reports with **detailed steps to reproduce** the bug, and feature requests with an explanation of **why that should be a core feature**, then you can post them [here](https://github.com/TWLan/Issues/issues).
 
 ###### Q: Can I play it over the internet or via Hamachi?
 
