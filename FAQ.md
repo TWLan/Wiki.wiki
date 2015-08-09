@@ -26,12 +26,12 @@ If you make sure to accompany bug reports with **detailed steps to reproduce** t
 ###### Q: Can I play it over the internet or via Hamachi?
 
 No. We put restrictions in place to make this impossible.  
-As per the [TWLan License](https://github.com/TWLan/twlan.github.io/wiki/License), it is forbidden to work around these restrictions.
+As per the [TWLan License](https://github.com/TWLan/Wiki/wiki/License), it is forbidden to work around these restrictions.
 
 ###### Q: How many people can play?
 
 Fifteen people per game world.    
-Again, as per the [TWLan License](https://github.com/TWLan/twlan.github.io/wiki/License), it is forbidden to work around this restriction.
+Again, as per the [TWLan License](https://github.com/TWLan/Wiki/wiki/License), it is forbidden to work around this restriction.
 
 ###### Q: How can I change the settings?
 
