@@ -1,4 +1,4 @@
-Languages: **[ [English](https://github.com/TWLan/Wiki/wiki/FAQ) ] [ Deutsch ]**
+**Language: [ [English](https://github.com/TWLan/Wiki/wiki/FAQ) ] [ Deutsch ]**
 
 ---
 
