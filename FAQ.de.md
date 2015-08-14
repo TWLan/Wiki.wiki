@@ -67,6 +67,10 @@ Sobald der Config Editor verfügbar ist, wird ein manuelles Neustarten nicht meh
 Im Moment gibt es keinen einfachen Weg, dies zu tun (was einer der Gründe ist, warum die aktuellen Builds "alpha" sind).  
 Erfahrene User können den Ordner `htdocs/config/worlds/world` (z.B.) nach `htdocs/config/worlds/world2` kopieren, und Adminer (im Admin Panel) benutzen, um die Tabellen `world_*` nach `world2_*` zu kopieren.
 
+###### Q: Es sagt mir, VCRUNTIME140.dll fehlt auf meinem Computer.
+
+Siehe [Punkt 3 der Installationsanweisungen](https://github.com/TWLan/Wiki/wiki/Installation-guide.de).
+
 ###### Q: Wann wird Version XYZ erscheinen?
 
 Sobald wir damit fertig sind.  
