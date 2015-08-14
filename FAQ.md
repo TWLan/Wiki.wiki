@@ -67,6 +67,10 @@ Once we have a config editor, restarting manually will no longer be necessary.
 There is currently no easy version to do that (which is one of the reasons the current builds are "alpha").  
 "Advanced" users can copy the folder `htdocs/config/worlds/world` to `htdocs/config/worlds/world2` (for example), and use Adminer (from the admin panel) to copy all `world_*` tables to `world2_*`.
 
+###### Q: It says VCRUNTIME140.dll is missing from my computer.
+
+See [step 3 of the installation guide](https://github.com/TWLan/Wiki/wiki/Installation-guide).
+
 ###### Q: When will version XYZ be released?
 
 When it's ready. It's as simple as that.  
