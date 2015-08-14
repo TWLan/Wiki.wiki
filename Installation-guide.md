@@ -4,7 +4,7 @@
 
 1. Download the latest version for your system from the [TWLan Project Page](https://twlan.github.io/).
 2. Extract the archive.
-3. Only for Windows, if you Windows version is **older** than Windows 10:  
+3. Only for Windows:  
    Download and install the [VC++ 2015 Redist](http://download.microsoft.com/download/9/3/F/93FCF1E7-E6A4-478B-96E7-D4B285925B00/vc_redist.x86.exe).
 4. Start the launcher:
   - **Windows:**  
