@@ -8,7 +8,7 @@
    Lade [VC++ 2015 Redist](http://download.microsoft.com/download/9/3/F/93FCF1E7-E6A4-478B-96E7-D4B285925B00/vc_redist.x86.exe) herunter und installiere es.
 4. Starte den Launcher:
   - **Windows:**  
-    Öffne den `bin` Ordner und doppel-clicke `launcher.exe`.
+    Öffne den `bin` Ordner und doppel-klicke `Launcher.exe`.
   - **Linux:**  
     1. Öffne ein Terminal.
     2. Gib `cd ` und einen Abstand ein, ziehe den TWLan Order ins Terminal-Fenster und drücke Enter.
