@@ -75,10 +75,3 @@ See [step 3 of the installation guide](https://github.com/TWLan/Wiki/wiki/Instal
 
 When it's ready. It's as simple as that.  
 You can monitor the [Milestones in the issue tracker](https://github.com/TWLan/Issues/milestones) to get an idea how ready it is.
-
-###### Q: Can I help translate the TWLan to another language?
-
-Yes, you can do that in out [Translation Center](https://twlan-lang.siguza.net/).  
-If you do not yet have an account, contact us via [Facebook](https://www.facebook.com/TribalWarsLan) or send one of the Developers (those with a blue name) a private message in our [Forum](http://twlan.org/showteam.php).  
-After logging in, you will be able to see which parts of each language file still needs translation, as well as add your own translations, and vote for certain translations, in case there is more than one for the same thing.  
-If we do not yet have your language listed there at all, just contact us again via one of the methods mentioned above.
