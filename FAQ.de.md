@@ -75,10 +75,3 @@ Siehe [Punkt 3 der Installationsanweisungen](https://github.com/TWLan/Wiki/wiki/
 
 Sobald wir damit fertig sind.  
 Du kannst die [Milestones im Issue Tracker](https://github.com/TWLan/Issues/milestones) verfolgen, um eine Idee zu bekommen, wie weit weg die nächste Version ist.
-
-###### Q: Kann ich helfen, die TWLan in eine andere Sprache zu übersetzen?
-
-Ja, das geht in unserem [Translation Center](https://twlan-lang.siguza.net/).  
-Falls Du noch keinen Account hast, kontaktiere und auf [Facebook](https://www.facebook.com/TribalWarsLan) oder schicke einem der Entwickler (die mit den blauen Namen) eine private Nachricht im [Forum](http://twlan.org/showteam.php).  
-Nach dem Einloggen kannst Du sehen, welche Teile jeder Sprachdatei noch übersetzt werden müssen, kannst deine Eigenen Übersetzungen hinzufügen und für gewisse Übersetzungen abstimmen, falls mehrere Übersetzungen für dasselbe vorhanden sind.  
-Falls Deine Sprache noch gar nicht aufgelistet ist, kontaktiere uns erneut, über eine der oben genannten Wege.
